@@ -19,29 +19,6 @@
 </div>
 
 
-## Architecture and flow
-
-```mermaid
-flowchart LR
-N0["GitHub profile"] --> N1["README rendering"] --> N2["SVG assets and external badges"]
-```
-
-## Actual project structure
-
-```text
-gosbertreonsi-ux/
-README.md
-animated-badges.svg
-coding-journey.svg
-image2.svg
-```
-
-Braces group actual siblings; nested directories not expanded.
-
-## Engineering review
-
-This is a profile repository, not an executable application. Preserve existing branding. Review SVG rendering, badge availability, accessibility and accuracy of skill claims.
-
 ## Local review and release checks
 
 View the rendered [GitHub profile](https://github.com/gosbertreonsi-ux). No installation or runtime server required.
