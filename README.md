@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="coding-journey.svg" width="30%" alt="Building secure, real-time systems" />
+  <img src="coding-journey.svg" width="30%" alt="Animated coding journey: Building secure, real-time systems" />
 </div>
 
 <div align="center">
@@ -18,3 +18,6 @@
 
 </div>
 
+
+
+[Browse project repositories](https://github.com/gosbertreonsi-ux?tab=repositories)
