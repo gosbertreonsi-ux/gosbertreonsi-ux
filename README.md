@@ -18,9 +18,3 @@
 
 </div>
 
-
-## Local review and release checks
-
-View the rendered [GitHub profile](https://github.com/gosbertreonsi-ux). No installation or runtime server required.
-
-Verify responsive layout, keyboard navigation, links and assets. Capture genuine screenshots where applicable. No verified public website deployment URL in this audit. Source review only; no runtime tests or application changes performed.
